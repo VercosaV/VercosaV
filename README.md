@@ -75,9 +75,12 @@
 ## 🐍 Jogo da Cobrinha
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VercosaV/VercosaV/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VercosaV/VercosaV/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub Streak Snake" src="https://raw.githubusercontent.com/VercosaV/VercosaV/output/github-contribution-grid-snake.svg">
-  </picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+          srcset="https://raw.githubusercontent.com/VercosaV/VercosaV/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)"
+          srcset="https://raw.githubusercontent.com/VercosaV/VercosaV/output/github-snake.svg" />
+  <img alt="Cobrinha comendo minhas contribuições"
+       src="https://raw.githubusercontent.com/VercosaV/VercosaV/output/github-snake.svg" />
+</picture>
 </div>
