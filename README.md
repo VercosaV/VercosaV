@@ -49,8 +49,10 @@
 ### 📈 GitHub Stats
 
 <div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=vitaooo&show_icons=true&theme=dark"/>
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vitaooo&layout=compact&theme=dark"/>
+  <img height="165" alt="Estatísticas do GitHub de VercosaV"
+       src="https://github-readme-stats.vercel.app/api?username=VercosaV&show_icons=true&theme=dark&hide_border=true" />
+  <img height="165" alt="Linguagens mais usadas por VercosaV"
+       src="https://github-readme-stats.vercel.app/api/top-langs/?username=VercosaV&layout=compact&theme=dark&hide_border=true" />
 </div>
 
 <p align="left">
