@@ -50,9 +50,9 @@
 
 <div align="center">
   <img height="165" alt="Estatísticas do GitHub de VercosaV"
-       src="https://github-readme-stats.vercel.app/api?username=VercosaV&show_icons=true&theme=dark&hide_border=true" />
+     src="https://raw.githubusercontent.com/VercosaV/VercosaV/output/stats.svg" />
   <img height="165" alt="Linguagens mais usadas por VercosaV"
-       src="https://github-readme-stats.vercel.app/api/top-langs/?username=VercosaV&layout=compact&theme=dark&hide_border=true" />
+     src="https://raw.githubusercontent.com/VercosaV/VercosaV/output/top-langs.svg" />
 </div>
 
 <p align="left">
