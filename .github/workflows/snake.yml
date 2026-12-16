@@ -33,6 +33,14 @@ jobs:
           path: dist/top-langs.svg
           token: ${{ secrets.GH_STATS_TOKEN }}
 
+      - name: Gerar card de linguagens (barras)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&langs_count=6&theme=dark&hide_border=true
+          path: dist/top-langs-barras.svg
+          token: ${{ secrets.GH_STATS_TOKEN }}
+
       - name: Gerar os SVGs da cobrinha
         uses: Platane/snk@v3
         with:

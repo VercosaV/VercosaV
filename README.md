@@ -55,6 +55,11 @@
      src="https://raw.githubusercontent.com/VercosaV/VercosaV/output/top-langs.svg" />
 </div>
 
+<div align="center">
+  <img alt="Linguagens mais usadas por VercosaV, em barras"
+     src="https://raw.githubusercontent.com/VercosaV/VercosaV/output/top-langs-barras.svg" />
+</div>
+
 <p align="left">
   💌 Aqui vai uma mensagem para entrar em contato comigo: ⤵️
 </p>
